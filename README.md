@@ -15,3 +15,10 @@ Feature space → Fisher alignment → Adaptation
 This is a **publication and project hub**. The linked preprint is the authoritative description of the method and experiments. This repository does not currently claim to provide model weights, training code, clinical data, or a validated clinical application.
 
 **Trustworthy AI by Design** · Bukhari Lab, St. John's University.
+
+## Explore this research
+
+<a href="https://huggingface.co/spaces/BukhariLab/ZFGA"><img src="https://github.com/bukharilab/bukharilab/raw/refs/heads/main/research-logo-ZFGA.svg" width="250" alt="ZFGA project identity"></a>
+
+[![Hugging Face project](https://img.shields.io/badge/Hugging_Face-Project-DBA238?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/ZFGA) [![Research Atlas](https://img.shields.io/badge/Research-Atlas-1D6670?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/ResearchAtlas)
+
